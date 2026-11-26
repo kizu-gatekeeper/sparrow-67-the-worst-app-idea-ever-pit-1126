@@ -1,6 +1,6 @@
 """Entry for make.fun: The Worst App Idea Ever Pitched.
 
-NapTrap, the subscription alarm that only rings in your dreams.
+NapTrap, the proud subscription alarm that only rings in your dreams.
 """
 import os
 
